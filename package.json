@@ -1,7 +1,7 @@
 {
   "name": "@falai/agent",
   "packageManager": "bun@1.4.4",
-  "version": "4.0.8",
+  "version": "4.0.9",
   "description": "Conversational state engine for TypeScript where the AI understands, but the code is in control",
   "type": "module",
   "main": "./dist/cjs/index.js",
@@ -97,8 +97,8 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@providerkit/agents": "^0.4.2",
-    "@providerkit/core": "^0.35.1",
+    "@providerkit/agents": "^0.4.6",
+    "@providerkit/core": "^0.38.0",
     "loglevel": "^1.9.2"
   },
   "peerDependencies": {
