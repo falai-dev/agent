@@ -2,6 +2,12 @@
 
 All notable changes to `@falai/agent` will be documented in this file.
 
+## [4.0.9] - 2026-12-18
+
+### Changed
+
+- Takes `@providerkit/core` 0.38 and `@providerkit/agents` 0.4.6. The `opencode-go` preset now asks `deepseek-v4.1-flash` (DeepSeek V4.1 Flash 1214) by default instead of rotating four older models, and `none` effort reaches it as `none`, so it does not think when you ask it not to. Pass `models` to keep the old ones. On OpenRouter, `deepseek/deepseek-v4.1-flash-1214` also takes `none` now. Apps that install `@providerkit/core` themselves should move to 0.38 with this release, so one copy is installed.
+
 ## [4.0.8] - 2026-11-26
 
 - `turn()` and `turnStream()` now use ProviderKit Agents to run tools between model calls. Your provider, permissions and saved sessions stay the same. Closing the stream while reading a reply closes that model stream without starting another tool round.
