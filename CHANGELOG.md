@@ -2,6 +2,12 @@
 
 All notable changes to `@falai/agent` will be documented in this file.
 
+## [4.0.10] - 2026-12-20
+
+### Changed
+
+- Takes `@providerkit/core` 0.39 and `@providerkit/agents` 0.4.7, whose peer range now accepts `^0.39.0`. Core 0.39 aligns the Antigravity Cloud Code and OpenCode Zen wires. Apps that install `@providerkit/core` themselves should move to 0.39 with this release, so one copy is installed.
+
 ## [4.0.9] - 2026-12-18
 
 ### Changed
